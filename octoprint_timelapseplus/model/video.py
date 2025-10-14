@@ -57,8 +57,8 @@ class Video:
             length=self.LENGTH,
             timestamp=self.TIMESTAMP,
             extension=self.EXTENSION,
-            thumbnail='/plugin/timelapseplus/thumbnail?type=video&id=' + self.ID,
-            url='/plugin/timelapseplus/download?type=video&id=' + self.ID
+            thumbnail='plugin/timelapseplus/thumbnail?type=video&id=' + self.ID,
+            url='plugin/timelapseplus/download?type=video&id=' + self.ID
         )
 
     def getId(self):

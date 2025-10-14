@@ -399,7 +399,7 @@ $(function() {
 
         self.api = function(command, payload = {}, successFn = null, errorFn = null, completeFn = null) {
             $.ajax({
-                url: "./plugin/timelapseplus/" + command,
+                url: "plugin/timelapseplus/" + command,
                 type: "POST",
                 dataType: "json",
                 data: JSON.stringify(payload),
@@ -428,7 +428,7 @@ $(function() {
             console.log(data);
 
             $.ajax({
-                url: "./plugin/timelapseplus/" + command,
+                url: "plugin/timelapseplus/" + command,
                 type: "POST",
                 data: data,
                 contentType: false,

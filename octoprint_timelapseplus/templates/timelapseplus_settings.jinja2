@@ -29,7 +29,7 @@
                     Open an Issue
                 </a>
             </div>
-            <a class="btn btn-mini" href="/plugin/timelapseplus/downloadLog" target="_blank">
+            <a class="btn btn-mini" href="plugin/timelapseplus/downloadLog" target="_blank">
                 <i class="fa fa-scroll"></i>
                 View Log File
             </a>
@@ -499,7 +499,7 @@
                         <div class="control-group">
                             <label class="control-label">Preview</label>
                             <div class="controls">
-                                <img style="width:15em" data-bind="attr: {src: '/plugin/timelapseplus/stabilizationEaseFnPreview?fn=' + settings.plugins.timelapseplus.stabilizationSettings.parkXSweepFn() + '&cycles=' + settings.plugins.timelapseplus.stabilizationSettings.parkXSweepCycles()}">
+                                <img style="width:15em" data-bind="attr: {src: 'plugin/timelapseplus/stabilizationEaseFnPreview?fn=' + settings.plugins.timelapseplus.stabilizationSettings.parkXSweepFn() + '&cycles=' + settings.plugins.timelapseplus.stabilizationSettings.parkXSweepCycles()}">
                             </div>
                         </div>
                     </div>
@@ -579,7 +579,7 @@
                         <div class="control-group">
                             <label class="control-label">Preview</label>
                             <div class="controls">
-                                <img style="width:15em" data-bind="attr: {src: '/plugin/timelapseplus/stabilizationEaseFnPreview?fn=' + settings.plugins.timelapseplus.stabilizationSettings.parkYSweepFn() + '&cycles=' + settings.plugins.timelapseplus.stabilizationSettings.parkYSweepCycles()}">
+                                <img style="width:15em" data-bind="attr: {src: 'plugin/timelapseplus/stabilizationEaseFnPreview?fn=' + settings.plugins.timelapseplus.stabilizationSettings.parkYSweepFn() + '&cycles=' + settings.plugins.timelapseplus.stabilizationSettings.parkYSweepCycles()}">
                             </div>
                         </div>
                     </div>
@@ -890,7 +890,7 @@
                     <div data-bind="visible: parent.editPreEnhancement().blur">
                         <label class="sub">Mask</label>
                         <div>
-                            <img style="width:8em" data-bind="visible: parent.editPreEnhancement().blurMask() != null, attr: {src: parent.editPreEnhancement().blurMask() == null ? '' : '/plugin/timelapseplus/maskPreview?id=' + parent.editPreEnhancement().blurMask()}">
+                            <img style="width:8em" data-bind="visible: parent.editPreEnhancement().blurMask() != null, attr: {src: parent.editPreEnhancement().blurMask() == null ? '' : 'plugin/timelapseplus/maskPreview?id=' + parent.editPreEnhancement().blurMask()}">
                             <div data-bind="visible: parent.editPreEnhancement().blurMask() == null" style="color: red !important">
                                 With Blur enabled you must provide a grayscale blur mask!
                             </div>
